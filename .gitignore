@@ -1,0 +1,57 @@
+# Gradle
+.gradle/
+build/
+*.jar
+*.zip
+
+# Kotlin
+out/
+*.kt.bak
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IntelliJ
+.classpath
+.project
+.settings/
+
+# Build outputs
+bin/
+dist/
+target/
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Gradle Daemon
+.gradle/daemon/
+
+# Test reports
+build/reports/
+build/test-results/
+
+# Kotlin compiler cache
+.kotlin/
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
